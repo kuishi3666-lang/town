@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Local tooling state
+.serena/
+
+# Generated artifacts and release packages
+artifacts/
+output/
+release/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Root-level raw imports that have been moved into src/assets
+/*-Audio.ogg
+/*-Audio.OGG
+/Meshy_AI__0704154219_texture.glb
+/*.zip
+
+# External source asset packs; keep README/licensing notes, track only selected runtime GLB files
+/src/assets/external-glb/kenney/raw-zips/
+/src/assets/external-glb/kenney/city-kit-suburban/
+/src/assets/external-glb/kenney/fantasy-town-kit/
+/src/assets/external-glb/kenney/modular-buildings/
